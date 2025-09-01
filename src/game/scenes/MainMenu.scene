@@ -1,0 +1,118 @@
+{
+    "id": "32e61890-e95a-4d4f-8c33-877c1b27b0b5",
+    "sceneType": "SCENE",
+    "settings": {
+        "exportClass": true,
+        "autoImport": true,
+        "preloadPackFiles": [],
+        "createMethodName": "editorCreate",
+        "sceneKey": "MainMenu",
+        "compilerOutputLanguage": "TYPE_SCRIPT",
+        "borderWidth": 1024,
+        "borderHeight": 768
+    },
+    "displayList": [
+        {
+            "type": "Image",
+            "id": "eddaf8e1-94d1-401d-a328-cdfb23d1fef5",
+            "label": "background",
+            "texture": {
+                "key": "background"
+            },
+            "x": 512,
+            "y": 384
+        },
+        {
+            "type": "ArcadeImage",
+            "id": "e5babb96-c526-40f4-94d3-ce0955d9767d",
+            "label": "logo",
+            "scope": "CLASS",
+            "hitArea.shape": "RECTANGLE",
+            "hitArea.width": 500,
+            "hitArea.height": 108,
+            "texture": {
+                "key": "logo"
+            },
+            "x": 512,
+            "y": 384,
+            "body.width": 500,
+            "body.height": 108
+        },
+        {
+            "type": "Text",
+            "id": "849c46c6-b507-4dba-9e0b-1d60465186c2",
+            "label": "text",
+            "scope": "CLASS",
+            "x": 512,
+            "y": 460,
+            "originX": 0.5,
+            "originY": 0.5,
+            "text": "Main Menu",
+            "align": "center",
+            "fontFamily": "Arial Black",
+            "fontSize": "38px",
+            "color": "#ffffff",
+            "stroke": "#000000",
+            "strokeThickness": 8
+        },
+        {
+            "type": "ArcadeImage",
+            "id": "eaf71640-6cbc-4d2a-9e15-fc460fbfe9d9",
+            "label": "star",
+            "scope": "CLASS",
+            "hitArea.shape": "RECTANGLE",
+            "hitArea.width": 64,
+            "hitArea.height": 64,
+            "texture": {
+                "key": "star"
+            },
+            "x": 509,
+            "y": 132,
+            "pushable": false,
+            "immovable": true,
+            "body.width": 64,
+            "body.height": 64
+        }
+    ],
+    "plainObjects": [
+        {
+            "id": "f9d3e889-8839-4ab4-812d-15ecb4b50e0c",
+            "type": "Keyboard.Key",
+            "label": "upKey",
+            "keyCode": "UP"
+        },
+        {
+            "id": "b24bbae9-986f-4da6-8286-b7b6308e2cff",
+            "type": "Keyboard.Key",
+            "label": "rightKey",
+            "keyCode": "RIGHT"
+        },
+        {
+            "id": "5e013cd0-c35f-40f1-90f7-181b702b1991",
+            "type": "Keyboard.Key",
+            "label": "downKey",
+            "keyCode": "DOWN"
+        },
+        {
+            "id": "674f91af-62f0-4e21-9a6f-48049092bab6",
+            "type": "Keyboard.Key",
+            "label": "leftKey",
+            "keyCode": "LEFT"
+        },
+        {
+            "id": "dc51fb20-b5f0-4c2a-87cd-cfa67b2d834d",
+            "type": "Collider",
+            "label": "collider",
+            "scope": "LOCAL",
+            "object1": "logo",
+            "object2": "star",
+            "collideCallback": "this.openDialog"
+        }
+    ],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}
